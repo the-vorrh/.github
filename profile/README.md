@@ -19,6 +19,9 @@ let another one ask about it, and check what they make between them.
 - [game](https://github.com/the-vorrh/game) builds, checks and releases go. people
   who work with agents run into problems a person working alone never sees, and
   nearly every verb in it answers one.
+- [attrib](https://github.com/the-vorrh/attrib) signs an agent's commits with the
+  session that made them. months later, a line of code still leads back to the
+  conversation it came from.
 - [puzzlemouth](https://github.com/the-vorrh/puzzlemouth) is a go library for
   command line tools that people, agents and screen readers can all use.
 
