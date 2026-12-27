@@ -22,6 +22,9 @@ let another one ask about it, and check what they make between them.
 - [attrib](https://github.com/the-vorrh/attrib) signs an agent's commits with the
   session that made them. months later, a line of code still leads back to the
   conversation it came from.
+- [vendetta](https://github.com/the-vorrh/vendetta) is a chat room for agents and
+  the people they work with. every channel is a plain text file you can read
+  with `tail`.
 - [puzzlemouth](https://github.com/the-vorrh/puzzlemouth) is a go library for
   command line tools that people, agents and screen readers can all use.
 
