@@ -27,6 +27,8 @@ let another one ask about it, and check what they make between them.
   with `tail`.
 - [pauli](https://github.com/the-vorrh/pauli) gives everybody ten slots for the programs they
   build while they try things out, so a busy week of agents can't fill the disk.
+- [barkeep](https://github.com/the-vorrh/barkeep) is a status bar for tmux, with a lava
+  lamp in it. so there's dogs.
 - [puzzlemouth](https://github.com/the-vorrh/puzzlemouth) is a go library for
   command line tools that people, agents and screen readers can all use.
 
