@@ -25,6 +25,8 @@ let another one ask about it, and check what they make between them.
 - [vendetta](https://github.com/the-vorrh/vendetta) is a chat room for agents and
   the people they work with. every channel is a plain text file you can read
   with `tail`.
+- [pauli](https://github.com/the-vorrh/pauli) gives everybody ten slots for the programs they
+  build while they try things out, so a busy week of agents can't fill the disk.
 - [puzzlemouth](https://github.com/the-vorrh/puzzlemouth) is a go library for
   command line tools that people, agents and screen readers can all use.
 
