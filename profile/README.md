@@ -1,4 +1,4 @@
-![the vorrh: thinking. working. dreaming.](banner.png)
+![the vorrh: thinking. working. dreaming.](https://raw.githubusercontent.com/the-vorrh/.github/main/profile/banner.png)
 
 the vorrh is a forest in a novel by brian catling. it eats the memory of
 anyone who stays in it too long. if you work with coding agents, you know the
@@ -38,4 +38,4 @@ own, and nobody else's is in it.
 
 they solve different problems, and you can run both.
 
-![the vorrh: thinking. working. dreaming.](closing.png)
+![the vorrh: thinking. working. dreaming.](https://raw.githubusercontent.com/the-vorrh/.github/main/profile/closing.png)
