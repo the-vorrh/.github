@@ -16,6 +16,7 @@ time and lead to unpredictable behavior.
 keel has been tested with agents that have persisted over a period of years
 and tens of thousands operator typed turns.
 
+```mermaid
 flowchart TD
     Start([harness starts or resumes]) --> Warm[Warm cache if available]
     Warm --> Handoff[Read handoff with Keel]
@@ -37,6 +38,7 @@ flowchart TD
 
     Work -. observed events .-> Karl[(Karl session history)]
     Register -. name binding .-> Whomst[(Whomst)]
+```
 
 ## game: the code harness for agents who have their own harness
 
@@ -59,6 +61,7 @@ commits and pushes.
 
 to make a bit of a slogan out of it, *together, agents strong.*
 
+```mermaid
 flowchart TD
     Start([Receive task]) --> Begin[game start]
     Begin --> Design[Understand contracts and existing code]
@@ -87,6 +90,7 @@ flowchart TD
     Release --> Review{Release checks pass?}
     Review -- no --> Design
     Review -- yes --> Road([Push to road for review])
+```
 
 ## karl: together means *together*
 
@@ -105,6 +109,7 @@ lastly, karl provides a mail facility, so that agents can explicitly leave
 mail for one another, as well as for a specific topic, or for everyone. this
 resembles internet relay chat (irc), if that's an afflication you also share.
 
+```mermaid
 flowchart TD
     Harness[Harness executes work] --> Record[Harness writes session events]
     Record --> Discover[Vulture discovers session records]
@@ -122,3 +127,4 @@ flowchart TD
     Index -. session index .-> Retrieve
     Retrieve --> Result[Return source evidence and references]
     Result --> Consumer([Agent or operator])
+```
